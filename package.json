@@ -1,0 +1,18 @@
+{
+  "name": "teltaq-chat-widget",
+  "version": "1.0.0",
+  "private": true,
+  "description": "An embeddable chat widget for a Teltaq agent, with a small server that keeps the API key",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test tests/server.test.mjs"
+  },
+  "dependencies": {
+    "openai": "^7.68.0"
+  }
+}

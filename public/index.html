@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Teltaq chat widget demo</title>
+  <style>
+    body { font: 16px/1.6 system-ui, sans-serif; max-width: 640px; margin: 48px auto; padding: 0 20px; color: #1d2329; }
+    code { background: #f2f4f7; padding: 2px 6px; border-radius: 4px; }
+    @media (prefers-color-scheme: dark) { body { background: #0f1114; color: #e8eaed; } code { background: #23272d; } }
+  </style>
+</head>
+<body>
+  <h1>Your site</h1>
+  <p>This page stands in for your website. The chat bubble in the corner is the widget: open it and ask your
+    Teltaq agent something.</p>
+  <p>To put it on another site, add one line to that site's pages and list the site in <code>ALLOWED_ORIGINS</code>:</p>
+  <p><code>&lt;script src="https://your-chat-server/widget.js" data-title="Ask us" defer&gt;&lt;/script&gt;</code></p>
+
+  <script src="/widget.js" data-title="Ask us" data-greeting="Hi! Ask me anything about our products and orders." defer></script>
+</body>
+</html>
