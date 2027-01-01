@@ -13,6 +13,6 @@
     "test": "node --test tests/server.test.mjs"
   },
   "dependencies": {
-    "openai": "^7.68.0"
+    "openai": "^7.82.1"
   }
 }
